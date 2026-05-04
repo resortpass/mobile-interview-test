@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CA4EE2272FA6B3CF00EFD978 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = CA4EE2262FA6B3CF00EFD978 /* Kingfisher */; };
+		CA4EE2332FA843A500EFD978 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = CA4EE2322FA843A100EFD978 /* README.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CA4EE1DF2FA6A3CB00EFD978 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA4EE1C92FA6A3C800EFD978 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA4EE1D02FA6A3C800EFD978;
+			remoteInfo = ResortPassTest;
+		};
+		CA4EE1E92FA6A3CB00EFD978 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA4EE1C92FA6A3C800EFD978 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA4EE1D02FA6A3C800EFD978;
+			remoteInfo = ResortPassTest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CA4EE1D12FA6A3C800EFD978 /* ResortPassTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = ResortPassTest.app; path = "/Users/arthurdearaujo/Downloads/ios-test/ResortPassTest/build/Debug-iphoneos/ResortPassTest.app"; sourceTree = "<absolute>"; };
+		CA4EE1DE2FA6A3CB00EFD978 /* ResortPassTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = ResortPassTestTests.xctest; path = "/Users/arthurdearaujo/Downloads/ios-test/ResortPassTest/build/Debug-iphoneos/ResortPassTest.app/PlugIns/ResortPassTestTests.xctest"; sourceTree = "<absolute>"; };
+		CA4EE1E82FA6A3CB00EFD978 /* ResortPassTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = ResortPassTestUITests.xctest; path = "/Users/arthurdearaujo/Downloads/ios-test/ResortPassTest/build/Debug-iphoneos/ResortPassTestUITests-Runner.app/PlugIns/ResortPassTestUITests.xctest"; sourceTree = "<absolute>"; };
+		CA4EE2322FA843A100EFD978 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CA4EE1D32FA6A3C800EFD978 /* ResortPassTest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ResortPassTest;
+			sourceTree = "<group>";
+		};
+		CA4EE1E12FA6A3CB00EFD978 /* ResortPassTestTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ResortPassTestTests;
+			sourceTree = "<group>";
+		};
+		CA4EE1EB2FA6A3CB00EFD978 /* ResortPassTestUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ResortPassTestUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA4EE1CE2FA6A3C800EFD978 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA4EE2272FA6B3CF00EFD978 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1DB2FA6A3CB00EFD978 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1E52FA6A3CB00EFD978 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA4EE1C82FA6A3C800EFD978 = {
+			isa = PBXGroup;
+			children = (
+				CA4EE2322FA843A100EFD978 /* README.md */,
+				CA4EE1D32FA6A3C800EFD978 /* ResortPassTest */,
+				CA4EE1E12FA6A3CB00EFD978 /* ResortPassTestTests */,
+				CA4EE1EB2FA6A3CB00EFD978 /* ResortPassTestUITests */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA4EE1D02FA6A3C800EFD978 /* ResortPassTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA4EE1F22FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTest" */;
+			buildPhases = (
+				CA4EE1CD2FA6A3C800EFD978 /* Sources */,
+				CA4EE1CE2FA6A3C800EFD978 /* Frameworks */,
+				CA4EE1CF2FA6A3C800EFD978 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CA4EE1D32FA6A3C800EFD978 /* ResortPassTest */,
+			);
+			name = ResortPassTest;
+			packageProductDependencies = (
+				CA4EE2262FA6B3CF00EFD978 /* Kingfisher */,
+			);
+			productName = ResortPassTest;
+			productReference = CA4EE1D12FA6A3C800EFD978 /* ResortPassTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CA4EE1DD2FA6A3CB00EFD978 /* ResortPassTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA4EE1F52FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTestTests" */;
+			buildPhases = (
+				CA4EE1DA2FA6A3CB00EFD978 /* Sources */,
+				CA4EE1DB2FA6A3CB00EFD978 /* Frameworks */,
+				CA4EE1DC2FA6A3CB00EFD978 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA4EE1E02FA6A3CB00EFD978 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CA4EE1E12FA6A3CB00EFD978 /* ResortPassTestTests */,
+			);
+			name = ResortPassTestTests;
+			packageProductDependencies = (
+			);
+			productName = ResortPassTestTests;
+			productReference = CA4EE1DE2FA6A3CB00EFD978 /* ResortPassTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CA4EE1E72FA6A3CB00EFD978 /* ResortPassTestUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA4EE1F82FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTestUITests" */;
+			buildPhases = (
+				CA4EE1E42FA6A3CB00EFD978 /* Sources */,
+				CA4EE1E52FA6A3CB00EFD978 /* Frameworks */,
+				CA4EE1E62FA6A3CB00EFD978 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA4EE1EA2FA6A3CB00EFD978 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CA4EE1EB2FA6A3CB00EFD978 /* ResortPassTestUITests */,
+			);
+			name = ResortPassTestUITests;
+			packageProductDependencies = (
+			);
+			productName = ResortPassTestUITests;
+			productReference = CA4EE1E82FA6A3CB00EFD978 /* ResortPassTestUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA4EE1C92FA6A3C800EFD978 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					CA4EE1D02FA6A3C800EFD978 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					CA4EE1DD2FA6A3CB00EFD978 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = CA4EE1D02FA6A3C800EFD978;
+					};
+					CA4EE1E72FA6A3CB00EFD978 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = CA4EE1D02FA6A3C800EFD978;
+					};
+				};
+			};
+			buildConfigurationList = CA4EE1CC2FA6A3C800EFD978 /* Build configuration list for PBXProject "ResortPassTest" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CA4EE1C82FA6A3C800EFD978;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CA4EE2252FA6B3CF00EFD978 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CA4EE1C82FA6A3C800EFD978;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA4EE1D02FA6A3C800EFD978 /* ResortPassTest */,
+				CA4EE1DD2FA6A3CB00EFD978 /* ResortPassTestTests */,
+				CA4EE1E72FA6A3CB00EFD978 /* ResortPassTestUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA4EE1CF2FA6A3C800EFD978 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA4EE2332FA843A500EFD978 /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1DC2FA6A3CB00EFD978 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1E62FA6A3CB00EFD978 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CA4EE1CD2FA6A3C800EFD978 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1DA2FA6A3CB00EFD978 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA4EE1E42FA6A3CB00EFD978 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CA4EE1E02FA6A3CB00EFD978 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA4EE1D02FA6A3C800EFD978 /* ResortPassTest */;
+			targetProxy = CA4EE1DF2FA6A3CB00EFD978 /* PBXContainerItemProxy */;
+		};
+		CA4EE1EA2FA6A3CB00EFD978 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA4EE1D02FA6A3C800EFD978 /* ResortPassTest */;
+			targetProxy = CA4EE1E92FA6A3CB00EFD978 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CA4EE1F02FA6A3CB00EFD978 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CA4EE1F12FA6A3CB00EFD978 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CA4EE1F32FA6A3CB00EFD978 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA4EE1F42FA6A3CB00EFD978 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CA4EE1F62FA6A3CB00EFD978 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ResortPassTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ResortPassTest";
+			};
+			name = Debug;
+		};
+		CA4EE1F72FA6A3CB00EFD978 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ResortPassTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ResortPassTest";
+			};
+			name = Release;
+		};
+		CA4EE1F92FA6A3CB00EFD978 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ResortPassTest;
+			};
+			name = Debug;
+		};
+		CA4EE1FA2FA6A3CB00EFD978 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72H7NZKH7W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = arthurdearaujo.ResortPassTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ResortPassTest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CA4EE1CC2FA6A3C800EFD978 /* Build configuration list for PBXProject "ResortPassTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA4EE1F02FA6A3CB00EFD978 /* Debug */,
+				CA4EE1F12FA6A3CB00EFD978 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA4EE1F22FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA4EE1F32FA6A3CB00EFD978 /* Debug */,
+				CA4EE1F42FA6A3CB00EFD978 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA4EE1F52FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA4EE1F62FA6A3CB00EFD978 /* Debug */,
+				CA4EE1F72FA6A3CB00EFD978 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA4EE1F82FA6A3CB00EFD978 /* Build configuration list for PBXNativeTarget "ResortPassTestUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA4EE1F92FA6A3CB00EFD978 /* Debug */,
+				CA4EE1FA2FA6A3CB00EFD978 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CA4EE2252FA6B3CF00EFD978 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.8.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CA4EE2262FA6B3CF00EFD978 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA4EE2252FA6B3CF00EFD978 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CA4EE1C92FA6A3C800EFD978 /* Project object */;
+}
