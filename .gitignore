@@ -1,0 +1,36 @@
+# Xcode user data
+*.xcuserdatad/
+*.xcuserstate
+xcuserdata/
+
+# Build artifacts
+build/
+DerivedData/
+*.o
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Pods/
+
+# macOS
+.DS_Store
+
+# Maestro test artifacts (per-flow screenshots, debug output)
+[0-9][0-9]-*.png
+.maestro/screenshots/
+!snapshots/[0-9][0-9]-*.png
+
+# One-off audit and debug screenshots (root-level)
+audit-*.png
+hero-*.png
+hotels-*.png
+# but DO commit the README hero banner PNGs in docs/media/
+!docs/media/hero-*.png
+
+# Multi-agent audit working files (scratch — not part of submission)
+team-audit/
+docs/media/*.mov

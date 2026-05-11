@@ -1,0 +1,26 @@
+appId: com.resortpass.interview.ResortPass
+name: Null-coord place — graceful failure (Brooklyn, FL)
+tags:
+  - states
+  - edge-cases
+  - search
+---
+- launchApp:
+    clearState: true
+
+- tapOn: "Search cities, hotels…"
+- inputText: "brooklyn"
+- extendedWaitUntil:
+    visible: "Brooklyn, Florida"
+    timeout: 5000
+
+# Tap on Brooklyn, Florida (which has null lat/lng in the real API)
+- tapOn: "Brooklyn, Florida"
+
+# Should NOT navigate to hotels; should show the null-coords state with a
+# semantically-correct CTA ("Search a nearby city"), not the dead-end "Try Again".
+- extendedWaitUntil:
+    visible: "Coordinates unavailable"
+    timeout: 3000
+- assertVisible: "Search a nearby city"
+- takeScreenshot: 05-null-coords-guard-failed
