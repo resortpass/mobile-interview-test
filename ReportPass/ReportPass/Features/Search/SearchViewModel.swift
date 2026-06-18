@@ -12,38 +12,40 @@ final class SearchViewModel {
         case error(String)
     }
 
-    var query: String = "" {
-        didSet { onQueryChanged() }
-    }
+    var query: String = ""
     private(set) var state: ViewState = .idle
 
     private let service: SearchService
     private let debounce: Duration
     private var searchTask: Task<Void, Never>?
+    private var lastSearchedTerm: String = ""
 
     init(service: SearchService, debounce: Duration = .milliseconds(500)) {
         self.service = service
         self.debounce = debounce
     }
 
-    func onAppear() {
-        if state == .idle && query.isEmpty {
-            state = .idle
-        }
-    }
+    /// Trigger a search for the given terms. Safe to call repeatedly with
+    /// the same value — a search that would not change the displayed results
+    /// is dropped so re-binding the TextField (e.g. when the view reappears
+    /// after navigating back from the detail screen) cannot restart it.
+    func search(for terms: String) {
+        let trimmed = terms.trimmingCharacters(in: .whitespacesAndNewlines)
 
-    private func onQueryChanged() {
-        // Cancel any in-flight request before scheduling another so the
-        // user never sees results for a stale keystroke.
-        searchTask?.cancel()
-
-        let trimmed = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
+            searchTask?.cancel()
+            lastSearchedTerm = ""
             state = .idle
             return
         }
 
+        // Already showing (or fetching) results for this term — nothing to do.
+        if trimmed == lastSearchedTerm { return }
+
+        searchTask?.cancel()
+        lastSearchedTerm = trimmed
         state = .loading
+
         searchTask = Task { [debounce, service, trimmed] in
             do {
                 try await Task.sleep(for: debounce)
@@ -70,6 +72,7 @@ final class SearchViewModel {
     }
 
     func retry() {
-        onQueryChanged()
+        lastSearchedTerm = ""
+        search(for: query)
     }
 }

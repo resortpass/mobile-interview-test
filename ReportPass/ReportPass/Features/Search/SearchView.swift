@@ -20,12 +20,10 @@ struct SearchView: View {
 
     @ViewBuilder
     private func content(viewModel: SearchViewModel) -> some View {
+        @Bindable var vm = viewModel
         VStack(spacing: 0) {
             SearchBar(
-                text: Binding(
-                    get: { viewModel.query },
-                    set: { viewModel.query = $0 }
-                ),
+                text: $vm.query,
                 isLoading: viewModel.state == .loading
             )
             .padding(.horizontal, AppSpacing.md)
@@ -61,6 +59,9 @@ struct SearchView: View {
                 }
                 .listStyle(.plain)
             }
+        }
+        .onChange(of: viewModel.query) { _, newValue in
+            viewModel.search(for: newValue)
         }
     }
 }
