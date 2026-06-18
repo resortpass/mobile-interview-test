@@ -1,21 +1,15 @@
-//
-//  ContentView.swift
-//  ReportPass
-//
-//  Created by Victor Ruiz on 6/18/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack {
+            SearchView()
+                .navigationDestination(for: Place.self) { place in
+                    // Hotel listing destination wired up in the next task.
+                    Text("Hotels near \(place.name)")
+                        .navigationTitle(place.name)
+                }
         }
-        .padding()
     }
 }
 
