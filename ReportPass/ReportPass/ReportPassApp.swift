@@ -1,17 +1,13 @@
-//
-//  ReportPassApp.swift
-//  ReportPass
-//
-//  Created by Victor Ruiz on 6/18/26.
-//
-
 import SwiftUI
 
 @main
 struct ReportPassApp: App {
+    private let dependencies = AppDependencies.live()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(\.appDependencies, dependencies)
         }
     }
 }
