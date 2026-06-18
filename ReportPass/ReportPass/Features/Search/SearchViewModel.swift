@@ -17,7 +17,8 @@ final class SearchViewModel {
 
     private let service: SearchService
     private let debounce: Duration
-    private var searchTask: Task<Void, Never>?
+    /// Exposed `private(set)` so tests can `await` the in-flight search.
+    private(set) var searchTask: Task<Void, Never>?
     private var lastSearchedTerm: String = ""
 
     init(service: SearchService, debounce: Duration = .milliseconds(500)) {

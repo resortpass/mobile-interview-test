@@ -16,7 +16,8 @@ final class HotelsViewModel {
     private let service: HotelsService
     private let latitude: Double
     private let longitude: Double
-    private var loadTask: Task<Void, Never>?
+    /// Exposed `private(set)` so tests can `await` the in-flight load.
+    private(set) var loadTask: Task<Void, Never>?
 
     init(service: HotelsService, latitude: Double, longitude: Double) {
         self.service = service
