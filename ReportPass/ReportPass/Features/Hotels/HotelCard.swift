@@ -46,7 +46,7 @@ struct HotelCard: View {
         .clipShape(RoundedRectangle(cornerRadius: AppRadius.lg))
         .overlay(
             RoundedRectangle(cornerRadius: AppRadius.lg)
-                .stroke(AppColors.separator, lineWidth: 0.5)
+                .stroke(AppColors.separator, lineWidth: 1.0)
         )
     }
 
