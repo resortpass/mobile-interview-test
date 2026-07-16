@@ -1,0 +1,54 @@
+name: ResortPassSearch
+options:
+  bundleIdPrefix: com.zebomedia
+  deploymentTarget:
+    iOS: "16.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "6.2"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+
+packages:
+  ResortPassSearchPackage:
+    path: ResortPassSearchPackage
+
+targets:
+  ResortPassSearch:
+    type: application
+    platform: iOS
+    sources:
+      - path: ResortPassSearch
+    dependencies:
+      - package: ResortPassSearchPackage
+        product: AppFeature
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.zebomedia.ResortPassSearch
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "0.1.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: ResortPassSearch
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+schemes:
+  ResortPassSearch:
+    build:
+      targets:
+        ResortPassSearch: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

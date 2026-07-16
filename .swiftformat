@@ -1,0 +1,20 @@
+--swiftversion 6.2
+
+--indent 4
+--maxwidth 120
+--allman false
+--ifdef no-indent
+--patternlet inline
+
+--wraparguments before-first
+--wrapparameters before-first
+--wrapcollections before-first
+--closurevoid preserve
+--funcattributes preserve
+--typeattributes preserve
+--varattributes preserve
+
+--enable blankLinesBetweenImports
+--disable redundantSelf, swiftTestingTestCaseNames
+
+--exclude **/Generated/**, **/.build/**, **/DerivedData/**, **/*.generated.swift, **/@__swiftmacro_*

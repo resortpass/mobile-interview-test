@@ -1,0 +1,39 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+**/xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+ResortPassSearchPackage/.build/
+ResortPassSearchPackage/.swiftpm/
+# The workspace lockfile is the single version pin; ignore the package-level copy.
+ResortPassSearchPackage/Package.resolved
+
+# Committed on purpose so a fresh clone runs with no tooling: ResortPassSearch.xcodeproj
+# (XcodeGen output — run `make generate` and re-commit after editing project.yml) and the
+# workspace's Package.resolved (pins SPM versions). Do NOT re-add ignore rules for them.
+
+# Keep the workspace shell; ignore its user state
+ResortPassSearch.xcworkspace/xcuserdata/
+
+# SourceKit-LSP / build server (absolute paths, machine-specific)
+buildServer.json
+.compile
+
+# FlowDeck UI-automation captures (ephemeral)
+.flowdeck/automation/
+
+# Claude Code worktrees (ephemeral; a `git add -A` would otherwise stage them as gitlinks)
+.claude/worktrees/
+
+# Codex worktrees (ephemeral)
+.worktrees/
+
+# macOS
+.DS_Store
+
+# Serena (MCP server) project files — machine/tool-specific, not version-controlled.
+.serena/

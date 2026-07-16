@@ -1,0 +1,281 @@
+openapi: "3.1.0"
+info:
+  title: "ResortPassSearch API"
+  version: "1.0.0"
+servers:
+  - url: https://staging-app.resortpass.com
+# Schemas reconciled against live staging responses. Most properties are optional and unknown fields are
+# ignored on decode, for resilience against a changing API. After editing, run `make generate-openapi`.
+paths:
+  /api/search/places/autocomplete:
+    get:
+      operationId: autocompletePlaces
+      summary: Autocomplete locations (cities, etc.) matching the search terms.
+      parameters:
+        - name: terms
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 10
+        - name: offset
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 0
+      responses:
+        "200":
+          description: Matching places.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Place"
+  /api/search/algolia_hotels_v7:
+    post:
+      operationId: searchHotels
+      summary: Search hotels near a geographic location.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HotelSearchRequest"
+      responses:
+        "200":
+          description: Hotel search results.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HotelSearchResponse"
+components:
+  schemas:
+    # A latitude or longitude. The API sends these as a JSON number for most places but as a string
+    # ("38.4591012") for others, so both shapes have to decode — one loose value would otherwise fail
+    # the whole array. `Services` parses either into a `Double`.
+    Coordinate:
+      oneOf:
+        - type: number
+        - type: string
+    Place:
+      type: object
+      # Only the fields the API guarantees on every place type (city / state / country / hotel /
+      # alias). `latitude`/`longitude` are deliberately absent: the API returns null for places that
+      # have no coordinates, and `required` here would make that a decode error rather than a value
+      # `Services` can filter out.
+      required:
+        - id
+        - name
+        - type
+      properties:
+        id: { type: integer }
+        name: { type: string }
+        type: { type: string }
+        detailed_type: { type: string }
+        url: { type: string }
+        state_code: { type: string }
+        country_code: { type: string }
+        city_name: { type: string }
+        latitude: { $ref: "#/components/schemas/Coordinate" }
+        longitude: { $ref: "#/components/schemas/Coordinate" }
+        indexName: { type: string }
+        objectID: { type: string }
+        queryID: { type: string }
+        # `parent_id`, `parent_type` and `distance_search_only` are intentionally undocumented. Nothing
+        # in the app reads them, and their real types contradict any single declaration: `parent_id` is
+        # an integer for cities but a country slug ("united_states_of_america") for states and null for
+        # countries. Undocumented properties are ignored on decode, so leaving them out is what keeps a
+        # search for "wash" — whose results include the state of Washington — from failing outright.
+    GeoLocation:
+      type: object
+      properties:
+        latitude: { type: number }
+        longitude: { type: number }
+    HotelSearchRequest:
+      type: object
+      properties:
+        location: { $ref: "#/components/schemas/GeoLocation" }
+        limit: { type: integer }
+        offset: { type: integer }
+    Currency:
+      type: object
+      properties:
+        id: { type: integer }
+        symbol: { type: string }
+        name: { type: string }
+        iso_code: { type: string }
+        created_at: { type: string }
+        updated_at: { type: string }
+        active: { type: boolean }
+    Amenity:
+      type: object
+      properties:
+        description: { type: string }
+        icon_text: { type: string }
+        name: { type: string }
+    ImageVariant:
+      type: object
+      properties:
+        url: { type: string }
+    Picture:
+      type: object
+      properties:
+        url: { type: string }
+        results: { $ref: "#/components/schemas/ImageVariant" }
+        details: { $ref: "#/components/schemas/ImageVariant" }
+    HotelImage:
+      type: object
+      properties:
+        picture: { $ref: "#/components/schemas/Picture" }
+    Product:
+      type: object
+      properties:
+        availability: { type: string }
+        id: { type: integer }
+        name: { type: string }
+        price: { type: number }
+        product_categories:
+          type: array
+          items: { type: string }
+        product_exclusive: { type: boolean }
+        product_exclusive_label: { type: string }
+        product_type_id: { type: integer }
+        product_type_name: { type: string }
+        product_type_sort_order: { type: integer }
+        quantity: { type: integer }
+        show_currency: { type: boolean }
+    Offer:
+      type: object
+      properties:
+        active: { type: boolean }
+        amount: { type: number }
+        id: { type: integer }
+        name: { type: string }
+        offer_type: { type: string }
+        product_ids:
+          type: array
+          items: { type: integer }
+        product_type_ids:
+          type: array
+          items: { type: integer }
+        value_add_type: { type: string }
+    Discount:
+      type: object
+      properties:
+        active: { type: boolean }
+        id: { type: integer }
+        percentage: { type: number }
+        product_ids:
+          type: array
+          items: { type: integer }
+        product_type_ids:
+          type: array
+          items: { type: integer }
+        short_title: { type: string }
+    Vibes:
+      type: object
+      properties:
+        primary: { type: string }
+        secondary: { type: string }
+    GeoLoc:
+      type: object
+      properties:
+        lat: { type: number }
+        lng: { type: number }
+    Hotel:
+      type: object
+      required:
+        - id
+        - name
+        - city_name
+        - state_code
+      properties:
+        active: { type: boolean }
+        adults_only: { type: boolean }
+        allow_booking: { type: string }
+        amenities:
+          type: array
+          items: { $ref: "#/components/schemas/Amenity" }
+        availability: { type: boolean }
+        avg_rating: { type: number }
+        cancellation_window: { type: integer }
+        can_be_cancelled: { type: boolean }
+        city_id: { type: integer }
+        city_name: { type: string }
+        city_sort_order: { type: integer }
+        closed_for_season: { type: boolean }
+        code: { type: string }
+        country: { type: string }
+        country_code: { type: string }
+        created_at: { type: string }
+        desktop_img: { type: string }
+        discounted: { type: boolean }
+        discounts:
+          type: array
+          items: { $ref: "#/components/schemas/Discount" }
+        distance_text: { type: string }
+        distance_miles: { type: number }
+        hotel_star: { type: integer }
+        hotels_count: { type: integer }
+        id: { type: integer }
+        image:
+          type: array
+          items: { $ref: "#/components/schemas/HotelImage" }
+        is_usa: { type: boolean }
+        latitude: { type: number }
+        longitude: { type: number }
+        name: { type: string }
+        neighborhood: { type: string }
+        objectID: { type: string }
+        offers:
+          type: array
+          items: { $ref: "#/components/schemas/Offer" }
+        product_categories:
+          type: array
+          items: { type: string }
+        product_id: { type: integer }
+        product_name: { type: string }
+        product_type_id: { type: integer }
+        products:
+          type: array
+          items: { $ref: "#/components/schemas/Product" }
+        rating: { type: number }
+        region:
+          type: array
+          items: { type: string }
+        relevancy_rank: { type: integer }
+        reopen_date: { type: string }
+        reviews: { type: integer }
+        short_desc: { type: string }
+        sort_order: { type: integer }
+        state: { type: string }
+        state_code: { type: string }
+        state_id: { type: integer }
+        timezone: { type: string }
+        url: { type: string }
+        vibes: { $ref: "#/components/schemas/Vibes" }
+        _geoloc: { $ref: "#/components/schemas/GeoLoc" }
+    HotelSearchResponse:
+      type: object
+      properties:
+        stage: { type: integer }
+        total: { type: integer }
+        pages: { type: integer }
+        page: { type: integer }
+        hits_per_page: { type: integer }
+        offset: { type: integer }
+        limit: { type: integer }
+        queryID: { type: string }
+        indexName: { type: string }
+        currency: { $ref: "#/components/schemas/Currency" }
+        user_from_usa: { type: boolean }
+        hotels:
+          type: array
+          items: { $ref: "#/components/schemas/Hotel" }

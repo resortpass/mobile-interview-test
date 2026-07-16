@@ -1,0 +1,1524 @@
+{
+  "stage": 1,
+  "total": 492,
+  "pages": 164,
+  "page": 0,
+  "hits_per_page": 3,
+  "offset": 0,
+  "limit": 3,
+  "queryID": "51a73296fd6eb843efba72287add1629",
+  "indexName": "staging_hotels_v3",
+  "currency": {
+    "id": 7,
+    "symbol": "$",
+    "name": "United States Dollar",
+    "iso_code": "USD",
+    "created_at": "2022-01-10T10:52:09.456-05:00",
+    "updated_at": "2022-01-10T10:52:09.456-05:00",
+    "active": true
+  },
+  "user_from_usa": true,
+  "hotels": [
+    {
+      "active": true,
+      "adults_only": false,
+      "allow_booking": "0",
+      "amenities": [
+        {
+          "description": "Drink Service",
+          "icon_text": "e906",
+          "name": "drink"
+        },
+        {
+          "description": "Food Service",
+          "icon_text": "e908",
+          "name": "food"
+        },
+        {
+          "description": "Pool",
+          "icon_text": "e909",
+          "name": "pool"
+        },
+        {
+          "description": "Beach Access",
+          "icon_text": "e915",
+          "name": "beach"
+        },
+        {
+          "description": "Towels",
+          "icon_text": "Towels",
+          "name": "towels"
+        },
+        {
+          "description": "Showers",
+          "icon_text": "Showers",
+          "name": "showers"
+        },
+        {
+          "description": "Restrooms",
+          "icon_text": "Restrooms",
+          "name": "restrooms"
+        },
+        {
+          "description": "Outdoor Pool",
+          "icon_text": "outdoor-pool",
+          "name": "outdoor-pool"
+        }
+      ],
+      "availability": true,
+      "avg_rating": 4.5,
+      "cancellation_window": 840,
+      "can_be_cancelled": true,
+      "city_id": 14,
+      "city_name": "Miami",
+      "city_sort_order": 1,
+      "closed_for_season": false,
+      "code": "FL",
+      "country": "United States of America",
+      "country_code": "US",
+      "created_at": "2018-06-15",
+      "desktop_img": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/29853/Savoy-pool-overhead.jpg",
+      "discounted": false,
+      "discounts": [],
+      "distance_text": "",
+      "distance_miles": 1.17,
+      "hotel_star": 4,
+      "hotels_count": 117,
+      "id": 92,
+      "image": [
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/29853/Savoy-pool-overhead.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/29853/results_Savoy-pool-overhead.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/29853/details_Savoy-pool-overhead.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22705/Savoy_pool_bar_and_seating.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22705/results_Savoy_pool_bar_and_seating.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22705/details_Savoy_pool_bar_and_seating.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22711/Savoy-pool-reserved-chair.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22711/results_Savoy-pool-reserved-chair.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22711/details_Savoy-pool-reserved-chair.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22709/Savoy_couple_lounging.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22709/results_Savoy_couple_lounging.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22709/details_Savoy_couple_lounging.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22710/Savoy-sand-seating-bathhouse.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22710/results_Savoy-sand-seating-bathhouse.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22710/details_Savoy-sand-seating-bathhouse.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22712/Savoy_table_spread_with_bucket.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22712/results_Savoy_table_spread_with_bucket.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22712/details_Savoy_table_spread_with_bucket.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22713/Savoy-poolside-reserved-chairs.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22713/results_Savoy-poolside-reserved-chairs.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22713/details_Savoy-poolside-reserved-chairs.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22714/Savoy_beach_bar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22714/results_Savoy_beach_bar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22714/details_Savoy_beach_bar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22715/Savoy_couple_on_beach.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22715/results_Savoy_couple_on_beach.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22715/details_Savoy_couple_on_beach.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22716/Savoy-blue-beach-chairs.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22716/results_Savoy-blue-beach-chairs.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22716/details_Savoy-blue-beach-chairs.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22717/Savoy-beach-with-lifeguard-house.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22717/results_Savoy-beach-with-lifeguard-house.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22717/details_Savoy-beach-with-lifeguard-house.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22718/Savoy-club-sandwich-plate.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22718/results_Savoy-club-sandwich-plate.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22718/details_Savoy-club-sandwich-plate.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22719/Savoy-sand--patio.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22719/results_Savoy-sand--patio.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22719/details_Savoy-sand--patio.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22721/Savoy_cocktail_on_chair.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22721/results_Savoy_cocktail_on_chair.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22721/details_Savoy_cocktail_on_chair.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22720/Savoy-pool-view-behind-chairs.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22720/results_Savoy-pool-view-behind-chairs.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22720/details_Savoy-pool-view-behind-chairs.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22722/Savoy-brkfst-plate.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22722/results_Savoy-brkfst-plate.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22722/details_Savoy-brkfst-plate.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22723/Savoy-wicker-seating.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22723/results_Savoy-wicker-seating.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22723/details_Savoy-wicker-seating.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22724/Savoy-pool-chairs-pink-umbrellas.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22724/results_Savoy-pool-chairs-pink-umbrellas.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22724/details_Savoy-pool-chairs-pink-umbrellas.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22725/Savoy-sushi-platter.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22725/results_Savoy-sushi-platter.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22725/details_Savoy-sushi-platter.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22726/Savoy_couple_walking.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22726/results_Savoy_couple_walking.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/22726/details_Savoy_couple_walking.jpg"
+            }
+          }
+        }
+      ],
+      "is_usa": true,
+      "latitude": 25.7737212,
+      "longitude": -80.1316964,
+      "name": "The Savoy Hotel & Beach Club",
+      "neighborhood": "South Beach",
+      "objectID": "92:3235512",
+      "offers": [],
+      "product_categories": [
+        "Pool"
+      ],
+      "product_id": 3235512,
+      "product_images": [],
+      "product_name": "Pool Chair ",
+      "product_type_id": 2,
+      "products": [
+        {
+          "availability": "available",
+          "id": 3235512,
+          "name": "Day Pass",
+          "price": 25.0,
+          "product_categories": [
+            "Pool"
+          ],
+          "product_type_id": 2,
+          "product_type_name": "Day Pass",
+          "product_type_sort_order": 1,
+          "quantity": 25,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3225794,
+          "name": "Daybed",
+          "price": 150.0,
+          "product_categories": [
+            "Pool",
+            "Beach"
+          ],
+          "product_type_id": 4,
+          "product_type_name": "Daybed",
+          "product_type_sort_order": 5,
+          "quantity": 4,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        }
+      ],
+      "rating": 4.5,
+      "region": [
+        "miami"
+      ],
+      "reopen_date": null,
+      "reviews": 692,
+      "short_desc": "Spend a day at South Beach's incredible oceanside paradise. The beautiful and vibrant pool and beach provides the best resort amenities for a dreamy daycation.",
+      "sort_order": 7,
+      "state": "Florida",
+      "state_code": "FL",
+      "state_id": 6,
+      "timezone": "America/New_York",
+      "url": "the-savoy-hotel-and-beach-club",
+      "vibes": {
+        "primary": "Trendy",
+        "secondary": null
+      },
+      "_geoloc": {
+        "lat": 25.7737212,
+        "lng": -80.1316964
+      },
+      "relevancy_rank": 1
+    },
+    {
+      "active": true,
+      "adults_only": false,
+      "allow_booking": "0",
+      "amenities": [
+        {
+          "description": "Beach Access",
+          "icon_text": "e915",
+          "name": "beach"
+        },
+        {
+          "description": "Spa",
+          "icon_text": "e902",
+          "name": "spa"
+        },
+        {
+          "description": "Hot Tub",
+          "icon_text": "e907",
+          "name": "hottub"
+        },
+        {
+          "description": "Pool",
+          "icon_text": "e909",
+          "name": "pool"
+        },
+        {
+          "description": "Food Service",
+          "icon_text": "e908",
+          "name": "food"
+        },
+        {
+          "description": "Drink Service",
+          "icon_text": "e906",
+          "name": "drink"
+        },
+        {
+          "description": "Towels",
+          "icon_text": "Towels",
+          "name": "towels"
+        },
+        {
+          "description": "Showers",
+          "icon_text": "Showers",
+          "name": "showers"
+        },
+        {
+          "description": "Restrooms",
+          "icon_text": "Restrooms",
+          "name": "restrooms"
+        },
+        {
+          "description": "Outdoor Pool",
+          "icon_text": "outdoor-pool",
+          "name": "outdoor-pool"
+        },
+        {
+          "description": "Relaxation Lounge",
+          "icon_text": "relaxation-lounge",
+          "name": "relaxation-lounge"
+        },
+        {
+          "description": "Sauna",
+          "icon_text": "sauna",
+          "name": "sauna"
+        },
+        {
+          "description": "Steam Room",
+          "icon_text": "steam-room",
+          "name": "steam-room"
+        },
+        {
+          "description": "Cold Plunge",
+          "icon_text": "cold-plunge",
+          "name": "cold-plunge"
+        },
+        {
+          "description": "Lockers",
+          "icon_text": "Lockers",
+          "name": "lockers"
+        },
+        {
+          "description": "Gym",
+          "icon_text": "e904",
+          "name": "fitness-center"
+        }
+      ],
+      "availability": true,
+      "avg_rating": 5.0,
+      "cancellation_window": 840,
+      "can_be_cancelled": true,
+      "city_id": 14,
+      "city_name": "Miami",
+      "city_sort_order": 1,
+      "closed_for_season": false,
+      "code": "FL",
+      "country": "United States of America",
+      "country_code": "US",
+      "created_at": "2022-10-31",
+      "desktop_img": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24678/edenroc-two-pool-overhead.jpg",
+      "discounted": false,
+      "discounts": [],
+      "distance_text": "",
+      "distance_miles": 2.07,
+      "hotel_star": 4,
+      "hotels_count": 117,
+      "id": 1636,
+      "image": [
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24678/edenroc-two-pool-overhead.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24678/results_edenroc-two-pool-overhead.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24678/details_edenroc-two-pool-overhead.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24669/edenroc-couple-pool-loungers.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24669/results_edenroc-couple-pool-loungers.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24669/details_edenroc-couple-pool-loungers.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32652/EdenRoc_beach.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32652/results_EdenRoc_beach.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32652/details_EdenRoc_beach.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24662/EdenRoc_aerial.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24662/results_EdenRoc_aerial.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24662/details_EdenRoc_aerial.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24661/edenroc-main-pool-hotel-in-back.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24661/results_edenroc-main-pool-hotel-in-back.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24661/details_edenroc-main-pool-hotel-in-back.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32653/EdenRoc_coconut.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32653/results_EdenRoc_coconut.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32653/details_EdenRoc_coconut.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24663/edenroc-pool-right-angle.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24663/results_edenroc-pool-right-angle.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24663/details_edenroc-pool-right-angle.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32656/EdenRoc_view.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32656/results_EdenRoc_view.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32656/details_EdenRoc_view.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32655/EdenRoc_poolchairs.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32655/results_EdenRoc_poolchairs.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32655/details_EdenRoc_poolchairs.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43009/EdenRocMiami_f_b3.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43009/results_EdenRocMiami_f_b3.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43009/details_EdenRocMiami_f_b3.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24665/edenroc-cocktail-tray.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24665/results_edenroc-cocktail-tray.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24665/details_edenroc-cocktail-tray.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43013/EdenRocMiami_room2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43013/results_EdenRocMiami_room2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43013/details_EdenRocMiami_room2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43011/EdenRocMiami_room3.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43011/results_EdenRocMiami_room3.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43011/details_EdenRocMiami_room3.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43012/EdenRocMiami_room.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43012/results_EdenRocMiami_room.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43012/details_EdenRocMiami_room.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43015/EdenRocMiami_room4.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43015/results_EdenRocMiami_room4.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43015/details_EdenRocMiami_room4.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43131/EdenRocMiami_spa5.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43131/results_EdenRocMiami_spa5.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43131/details_EdenRocMiami_spa5.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43133/EdenRocMiami_spa3.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43133/results_EdenRocMiami_spa3.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43133/details_EdenRocMiami_spa3.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43132/EdenRocMiami_spa.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43132/results_EdenRocMiami_spa.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43132/details_EdenRocMiami_spa.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43134/EdenRocMiami_spa2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43134/results_EdenRocMiami_spa2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43134/details_EdenRocMiami_spa2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24675/edenroc-spa-relaxation.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24675/results_edenroc-spa-relaxation.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24675/details_edenroc-spa-relaxation.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43008/EdenRocMiami_f_b2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43008/results_EdenRocMiami_f_b2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43008/details_EdenRocMiami_f_b2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32654/EdenRoc_beach2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32654/results_EdenRoc_beach2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32654/details_EdenRoc_beach2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32658/EdenRoc_drinks.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32658/results_EdenRoc_drinks.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32658/details_EdenRoc_drinks.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32657/EdenRoc_friends.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32657/results_EdenRoc_friends.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/32657/details_EdenRoc_friends.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43010/EdenRocMiami_f_b.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43010/results_EdenRocMiami_f_b.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43010/details_EdenRocMiami_f_b.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24667/edenroc-pool-hotel-on-right.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24667/results_edenroc-pool-hotel-on-right.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24667/details_edenroc-pool-hotel-on-right.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24664/edenroc-couple-on-daybed.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24664/results_edenroc-couple-on-daybed.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24664/details_edenroc-couple-on-daybed.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24668/edenroc-round-pool-ocean-view.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24668/results_edenroc-round-pool-ocean-view.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24668/details_edenroc-round-pool-ocean-view.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24672/edenroc-pool-beach-on-right.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24672/results_edenroc-pool-beach-on-right.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24672/details_edenroc-pool-beach-on-right.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24673/edenroc-family-on-beach.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24673/results_edenroc-family-on-beach.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24673/details_edenroc-family-on-beach.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24666/edenroc-poolside-bar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24666/results_edenroc-poolside-bar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24666/details_edenroc-poolside-bar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24671/edenroc-pool-with-table-seating.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24671/results_edenroc-pool-with-table-seating.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24671/details_edenroc-pool-with-table-seating.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24674/edenroc-beach-overhead.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24674/results_edenroc-beach-overhead.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24674/details_edenroc-beach-overhead.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24676/edenroc-lobby.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24676/results_edenroc-lobby.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24676/details_edenroc-lobby.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24670/edenroc-taco-plate.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24670/results_edenroc-taco-plate.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/24670/details_edenroc-taco-plate.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43135/EdenRocMiami_spa4.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43135/results_EdenRocMiami_spa4.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/43135/details_EdenRocMiami_spa4.jpg"
+            }
+          }
+        }
+      ],
+      "is_usa": true,
+      "latitude": 25.8197539,
+      "longitude": -80.122096,
+      "name": "Eden Roc Miami Beach",
+      "neighborhood": null,
+      "objectID": "1636:3240668",
+      "offers": [],
+      "product_categories": [
+        "Pool"
+      ],
+      "product_id": 3240668,
+      "product_images": [],
+      "product_name": "Aperol Spritz Daybed",
+      "product_type_id": 4,
+      "products": [
+        {
+          "availability": "available",
+          "id": 3228315,
+          "name": "Massage",
+          "price": 190.0,
+          "product_categories": [
+            "Spa",
+            "Pool"
+          ],
+          "product_type_id": 7,
+          "product_type_name": "Massage",
+          "product_type_sort_order": 9,
+          "quantity": 10,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3224807,
+          "name": "Spa Pass",
+          "price": 140.0,
+          "product_categories": [
+            "Spa",
+            "Pool"
+          ],
+          "product_type_id": 3,
+          "product_type_name": "Spa Pass",
+          "product_type_sort_order": 2,
+          "quantity": 10,
+          "show_currency": false,
+          "product_exclusive": true,
+          "product_exclusive_label": "Spa Exclusive"
+        },
+        {
+          "availability": "available",
+          "id": 3225369,
+          "name": "Daybed",
+          "price": 150.0,
+          "product_categories": [
+            "Pool"
+          ],
+          "product_type_id": 4,
+          "product_type_name": "Daybed",
+          "product_type_sort_order": 5,
+          "quantity": 3,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3228317,
+          "name": "Couples Spa",
+          "price": 350.0,
+          "product_categories": [
+            "Spa",
+            "Beach",
+            "Pool"
+          ],
+          "product_type_id": 53,
+          "product_type_name": "Couples Spa",
+          "product_type_sort_order": 12,
+          "quantity": 2,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3240452,
+          "name": "Facial",
+          "price": 185.0,
+          "product_categories": [
+            "Beach",
+            "Spa",
+            "Pool"
+          ],
+          "product_type_id": 51,
+          "product_type_name": "Facial",
+          "product_type_sort_order": 10,
+          "quantity": 5,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3229385,
+          "name": "Beach Pass",
+          "price": 50.0,
+          "product_categories": [
+            "Beach"
+          ],
+          "product_type_id": 10,
+          "product_type_name": "Beach Pass",
+          "product_type_sort_order": 7,
+          "quantity": 99,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3224805,
+          "name": "Day Pass",
+          "price": 50.0,
+          "product_categories": [
+            "Pool"
+          ],
+          "product_type_id": 2,
+          "product_type_name": "Day Pass",
+          "product_type_sort_order": 1,
+          "quantity": 78,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3224808,
+          "name": "Day Room",
+          "price": 180.0,
+          "product_categories": [
+            "Day Room",
+            "Beach",
+            "Pool"
+          ],
+          "product_type_id": 8,
+          "product_type_name": "Day Room",
+          "product_type_sort_order": 20,
+          "quantity": 3,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        }
+      ],
+      "rating": 5.0,
+      "region": [
+        "miami"
+      ],
+      "reopen_date": null,
+      "reviews": 1,
+      "short_desc": "Enjoy beachfront pools, white sand beach, and spacious day rooms at this timeless resort. ",
+      "sort_order": 3,
+      "state": "Florida",
+      "state_code": "FL",
+      "state_id": 6,
+      "timezone": "America/New_York",
+      "url": "eden-roc-miami-beach",
+      "vibes": {
+        "primary": "Luxe",
+        "secondary": null
+      },
+      "_geoloc": {
+        "lat": 25.8197539,
+        "lng": -80.122096
+      },
+      "relevancy_rank": 1
+    },
+    {
+      "active": true,
+      "adults_only": false,
+      "allow_booking": "0",
+      "amenities": [
+        {
+          "description": "Drink Service",
+          "icon_text": "e906",
+          "name": "drink"
+        },
+        {
+          "description": "Food Service",
+          "icon_text": "e908",
+          "name": "food"
+        },
+        {
+          "description": "Pool",
+          "icon_text": "e909",
+          "name": "pool"
+        },
+        {
+          "description": "Gym",
+          "icon_text": "e904",
+          "name": "fitness-center"
+        },
+        {
+          "description": "Hot Tub",
+          "icon_text": "e907",
+          "name": "hottub"
+        },
+        {
+          "description": "Towels",
+          "icon_text": "Towels",
+          "name": "towels"
+        },
+        {
+          "description": "Airport Shuttle",
+          "icon_text": "Airport Shuttle",
+          "name": "airport-shuttle"
+        },
+        {
+          "description": "Luggage Storage",
+          "icon_text": "Luggage Storage",
+          "name": "luggage-storage"
+        },
+        {
+          "description": "Restrooms",
+          "icon_text": "Restrooms",
+          "name": "restrooms"
+        },
+        {
+          "description": "Outdoor Pool",
+          "icon_text": "outdoor-pool",
+          "name": "outdoor-pool"
+        },
+        {
+          "description": "Showers",
+          "icon_text": "Showers",
+          "name": "showers"
+        }
+      ],
+      "availability": true,
+      "avg_rating": 4.5,
+      "cancellation_window": 1,
+      "can_be_cancelled": true,
+      "city_id": 14,
+      "city_name": "Miami",
+      "city_sort_order": 1,
+      "closed_for_season": false,
+      "code": "FL",
+      "country": "United States of America",
+      "country_code": "US",
+      "created_at": "2019-11-08",
+      "desktop_img": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12438/hiltonmiamiairportpool2.jpg",
+      "discounted": false,
+      "discounts": [],
+      "distance_text": "",
+      "distance_miles": 9.27,
+      "hotel_star": 4,
+      "hotels_count": 117,
+      "id": 504,
+      "image": [
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12438/hiltonmiamiairportpool2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12438/results_hiltonmiamiairportpool2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12438/details_hiltonmiamiairportpool2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12460/PoolStockPhoto.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12460/results_PoolStockPhoto.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12460/details_PoolStockPhoto.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12437/hiltonmiamiairportaerial.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12437/results_hiltonmiamiairportaerial.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12437/details_hiltonmiamiairportaerial.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4308/bluelagoonguacjpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4308/results_bluelagoonguacjpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4308/details_bluelagoonguacjpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12453/hiltonmiamiairportpool5.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12453/results_hiltonmiamiairportpool5.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12453/details_hiltonmiamiairportpool5.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12445/hiltonmiamiairportfountain.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12445/results_hiltonmiamiairportfountain.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12445/details_hiltonmiamiairportfountain.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12442/hiltonmiamiairportdrink.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12442/results_hiltonmiamiairportdrink.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12442/details_hiltonmiamiairportdrink.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12449/hiltonmiamiairportpool6.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12449/results_hiltonmiamiairportpool6.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12449/details_hiltonmiamiairportpool6.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12444/hiltonmiamiairportfood.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12444/results_hiltonmiamiairportfood.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12444/details_hiltonmiamiairportfood.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12441/hiltonmiamiairportbar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12441/results_hiltonmiamiairportbar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12441/details_hiltonmiamiairportbar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12448/hiltonmiamiairportpool.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12448/results_hiltonmiamiairportpool.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12448/details_hiltonmiamiairportpool.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12457/hiltonmiamihottub.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12457/results_hiltonmiamihottub.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12457/details_hiltonmiamihottub.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12451/hiltonmiamiairportgrabngo2.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12451/results_hiltonmiamiairportgrabngo2.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12451/details_hiltonmiamiairportgrabngo2.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12458/hiltonmiamibartender.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12458/results_hiltonmiamibartender.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12458/details_hiltonmiamibartender.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4307/bluelagoonbar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4307/results_bluelagoonbar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4307/details_bluelagoonbar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12452/hiltonmiamiairportpool4.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12452/results_hiltonmiamiairportpool4.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12452/details_hiltonmiamiairportpool4.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4306/bluelagoonfood.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4306/results_bluelagoonfood.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4306/details_bluelagoonfood.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12440/hiltonairportmiamibar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12440/results_hiltonairportmiamibar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12440/details_hiltonairportmiamibar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4305/bluelagoonpooloverview.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4305/results_bluelagoonpooloverview.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4305/details_bluelagoonpooloverview.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12439/hiltonmiamiairporttowelsbar.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12439/results_hiltonmiamiairporttowelsbar.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12439/details_hiltonmiamiairporttowelsbar.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12450/hiltonmiamiairportbenches.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12450/results_hiltonmiamiairportbenches.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12450/details_hiltonmiamiairportbenches.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4309/bluelagoongym.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4309/results_bluelagoongym.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/4309/details_bluelagoongym.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12446/hiltonmiamiairportgrabngo.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12446/results_hiltonmiamiairportgrabngo.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12446/details_hiltonmiamiairportgrabngo.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12459/hiltonmiamiwhiskey.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12459/results_hiltonmiamiwhiskey.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12459/details_hiltonmiamiwhiskey.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12447/hiltonmiamiairportlobby.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12447/results_hiltonmiamiairportlobby.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12447/details_hiltonmiamiairportlobby.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12455/hiltonmiamiairportwalking.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12455/results_hiltonmiamiairportwalking.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12455/details_hiltonmiamiairportwalking.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12456/hiltonmiamiairportsunsetdinner.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12456/results_hiltonmiamiairportsunsetdinner.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12456/details_hiltonmiamiairportsunsetdinner.jpg"
+            }
+          }
+        },
+        {
+          "picture": {
+            "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12454/hiltonmiamiairportsunset.jpg",
+            "results": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12454/results_hiltonmiamiairportsunset.jpg"
+            },
+            "details": {
+              "url": "https://s3.us-west-2.amazonaws.com/assets-staging.resortpass.dev/uploads/image/picture/12454/details_hiltonmiamiairportsunset.jpg"
+            }
+          }
+        }
+      ],
+      "is_usa": true,
+      "latitude": 25.7821838,
+      "longitude": -80.2786922,
+      "name": "Hilton Miami Airport Blue Lagoon",
+      "neighborhood": "Flagami",
+      "objectID": "504:3222498",
+      "offers": [],
+      "product_categories": [
+        "Pool"
+      ],
+      "product_id": 3222498,
+      "product_images": [],
+      "product_name": "Family Pass",
+      "product_type_id": 55,
+      "products": [
+        {
+          "availability": "available",
+          "id": 3222498,
+          "name": "Family Pass",
+          "price": 90.0,
+          "product_categories": [
+            "Pool"
+          ],
+          "product_type_id": 55,
+          "product_type_name": "Family Pass",
+          "product_type_sort_order": 3,
+          "quantity": 15,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        },
+        {
+          "availability": "available",
+          "id": 3222497,
+          "name": "Day Pass",
+          "price": 20.0,
+          "product_categories": [
+            "Pool"
+          ],
+          "product_type_id": 2,
+          "product_type_name": "Day Pass",
+          "product_type_sort_order": 1,
+          "quantity": 15,
+          "show_currency": false,
+          "product_exclusive": false,
+          "product_exclusive_label": ""
+        }
+      ],
+      "rating": 4.5,
+      "region": [
+        "miami"
+      ],
+      "reopen_date": null,
+      "reviews": 473,
+      "short_desc": "Go for a swim in the outdoor pool overlooking the water at the Hilton Miami Airport Blue Lagoon, an expansive hotel located on a peninsula overlooking the Blue Lagoon.",
+      "sort_order": 500,
+      "state": "Florida",
+      "state_code": "FL",
+      "state_id": 6,
+      "timezone": "America/New_York",
+      "url": "hilton-miami-airport-blue-lagoon",
+      "vibes": {
+        "primary": null,
+        "secondary": null
+      },
+      "_geoloc": {
+        "lat": 25.7821838,
+        "lng": -80.2786922
+      },
+      "relevancy_rank": 3
+    }
+  ]
+}
