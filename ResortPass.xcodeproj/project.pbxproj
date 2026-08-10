@@ -1,0 +1,788 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03CD56056DF7718CCB0A27C1 /* SearchPreviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557A491E2540932C53F0200A /* SearchPreviewApp.swift */; };
+		07ECFB0E59B722276EC01E67 /* SearchClient in Frameworks */ = {isa = PBXBuildFile; productRef = 37CCDE207F05EADA0EDCB3D3 /* SearchClient */; };
+		094A711AF568E24FEB65A8CC /* HotelsClient in Frameworks */ = {isa = PBXBuildFile; productRef = B5B7D0CA830C9A88859C9C0F /* HotelsClient */; };
+		26A8888974478B7E0FEDEAD6 /* StorageFactory in Frameworks */ = {isa = PBXBuildFile; productRef = CC67287F0669C4D8D8799083 /* StorageFactory */; };
+		29A089370BCC1005CD2CBC6B /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 3D851D4D6C97BF7B6741310E /* Storage */; };
+		2EE0DCD811EC6A5B5BEBAF42 /* SearchFeature in Frameworks */ = {isa = PBXBuildFile; productRef = C85AFCA025371E2CCA161A68 /* SearchFeature */; };
+		493AC98CD3BF42DA65879096 /* SearchRepository in Frameworks */ = {isa = PBXBuildFile; productRef = 0EF85B56437C3392BAE6FD95 /* SearchRepository */; };
+		61CB76C4457126DD5B6E485F /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = CC17EF08407E29981BDF4110 /* DesignSystem */; };
+		6436E7812D1C076487C3832E /* HotelsRepositoryLive in Frameworks */ = {isa = PBXBuildFile; productRef = AFE6BB93840BF609D3160716 /* HotelsRepositoryLive */; };
+		67E72C9E2A28B5E93A016F46 /* HotelsRepository in Frameworks */ = {isa = PBXBuildFile; productRef = BB7DF27CAD037F7A03312DC6 /* HotelsRepository */; };
+		6D0D44302EB4BA33DA0F1A1E /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 935DCE1D20498059CCE52B99 /* DesignSystem */; };
+		70388FCF78026FA0FA890A85 /* Models in Frameworks */ = {isa = PBXBuildFile; productRef = 78993359278E9B44215D863C /* Models */; };
+		71C02B95AD3732BD16273650 /* SearchRepositoryLive in Frameworks */ = {isa = PBXBuildFile; productRef = 33CDE3CBA2F18D7CC21D0C8E /* SearchRepositoryLive */; };
+		8EF6DC20C9D2645903E8C818 /* Models in Frameworks */ = {isa = PBXBuildFile; productRef = 5248CD4963F3A602AD586788 /* Models */; };
+		95D155EF2D5621353ECBB72D /* HotelsRepository in Frameworks */ = {isa = PBXBuildFile; productRef = 109796F4920727C82FF7EB5F /* HotelsRepository */; };
+		9628561E7977EF7826946D80 /* AppFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 88F7165F8DA603849DF85180 /* AppFeature */; };
+		A275DB94283CF8C742900B2C /* Models in Frameworks */ = {isa = PBXBuildFile; productRef = 9D774E24C6756E31618AB15C /* Models */; };
+		A63AA21FF9AC12D80F76F74D /* SearchRepository in Frameworks */ = {isa = PBXBuildFile; productRef = 322B04C40ED7F0AF2C2430F5 /* SearchRepository */; };
+		B05C6A79C0C9B8D3CBE9A5E2 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = C22A5A5052C78FA197890959 /* DesignSystem */; };
+		CEF45FD7F786C303AAE53B85 /* DetailsPreviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A510DB0008394CE6275907 /* DetailsPreviewApp.swift */; };
+		D14044387745152BD338531F /* SearchFeature in Frameworks */ = {isa = PBXBuildFile; productRef = ED11E3B40AEDB9EFECCA476C /* SearchFeature */; };
+		D6CB8FDE4B1415A3F8773DDE /* DetailsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = FD5D3B2075961B9F769F218B /* DetailsFeature */; };
+		D6D836B6358DAC0AE33EA049 /* DetailsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 84E5ED6DE514A6191A6816CB /* DetailsFeature */; };
+		DF8EA4383CEE323ED5168B4C /* NetworkingLogging in Frameworks */ = {isa = PBXBuildFile; productRef = 5DF3EB25D683D4D3CAADB7EE /* NetworkingLogging */; };
+		E46B3718A8D3FB23FC1B4B6C /* ResilientDecoding in Frameworks */ = {isa = PBXBuildFile; productRef = 8B727B357D849B8DFBFA94B6 /* ResilientDecoding */; };
+		F290398803B7B7CAE3A9ABE4 /* DesignSystemNuke in Frameworks */ = {isa = PBXBuildFile; productRef = 0001A0FD1E4DD0B587232225 /* DesignSystemNuke */; };
+		F3836A3F9EDC42CF01FBE9C3 /* NetworkingGet in Frameworks */ = {isa = PBXBuildFile; productRef = 75AE78C9D237A82545B0F818 /* NetworkingGet */; };
+		FBD8E7C3E307FCD9C39DD84E /* ResortPassApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78BD227728A6FCE9AAC2CF50 /* ResortPassApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01EDCC900DE560379C437079 /* ResortPass.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ResortPass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D9437C5C77BDC0DCB643FFC /* Networking */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Networking; path = Packages/Core/Networking; sourceTree = SOURCE_ROOT; };
+		1E48373A4F9CBAC6601EAC5F /* ResilientDecoding */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ResilientDecoding; path = Packages/Core/ResilientDecoding; sourceTree = SOURCE_ROOT; };
+		233E283969F63AA1443942EF /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+		246B84038C45FFACC3849EFF /* Storage */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Storage; path = Packages/Core/Storage; sourceTree = SOURCE_ROOT; };
+		4144C6D5FE28F2B469D705AA /* SearchPreview.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SearchPreview.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		557A491E2540932C53F0200A /* SearchPreviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPreviewApp.swift; sourceTree = "<group>"; };
+		564DF0DCC37324BE18C4CC6D /* Clients */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Clients; path = Packages/Services/Clients; sourceTree = SOURCE_ROOT; };
+		5CF6E530E7568E3F5BDA47CB /* App */ = {isa = PBXFileReference; lastKnownFileType = folder; name = App; path = Features/App; sourceTree = SOURCE_ROOT; };
+		72D5149FD04E27DDB131ABD5 /* Details */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Details; path = Features/Details; sourceTree = SOURCE_ROOT; };
+		7721970582036613F4E0260D /* Repositories */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Repositories; path = Packages/Domain/Repositories; sourceTree = SOURCE_ROOT; };
+		78BD227728A6FCE9AAC2CF50 /* ResortPassApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResortPassApp.swift; sourceTree = "<group>"; };
+		9314304127FD1DBE68A7D1D7 /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
+		936E18CF32F6D9991B705F87 /* REQUIREMENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = REQUIREMENTS.md; sourceTree = "<group>"; };
+		9E51A4934FE575902A5E8D00 /* DetailsPreview.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DetailsPreview.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A70D38247EA6AE5FB2FCAD4B /* generate.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = generate.sh; sourceTree = "<group>"; };
+		E4A510DB0008394CE6275907 /* DetailsPreviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsPreviewApp.swift; sourceTree = "<group>"; };
+		EB47EE149FCC28E79470E32F /* Search */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Search; path = Features/Search; sourceTree = SOURCE_ROOT; };
+		EC6BF6CB3B84CF718421599C /* DesignSystem */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DesignSystem; path = Packages/DesignSystem; sourceTree = SOURCE_ROOT; };
+		F619340D894E8763757D1FE5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		FF1B1BD352FA64FF5D0BD249 /* Models */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Models; path = Packages/Domain/Models; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5B12DA9FBBDA87F301AE2D29 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9628561E7977EF7826946D80 /* AppFeature in Frameworks */,
+				D14044387745152BD338531F /* SearchFeature in Frameworks */,
+				D6D836B6358DAC0AE33EA049 /* DetailsFeature in Frameworks */,
+				493AC98CD3BF42DA65879096 /* SearchRepository in Frameworks */,
+				71C02B95AD3732BD16273650 /* SearchRepositoryLive in Frameworks */,
+				67E72C9E2A28B5E93A016F46 /* HotelsRepository in Frameworks */,
+				6436E7812D1C076487C3832E /* HotelsRepositoryLive in Frameworks */,
+				6D0D44302EB4BA33DA0F1A1E /* DesignSystem in Frameworks */,
+				F290398803B7B7CAE3A9ABE4 /* DesignSystemNuke in Frameworks */,
+				07ECFB0E59B722276EC01E67 /* SearchClient in Frameworks */,
+				094A711AF568E24FEB65A8CC /* HotelsClient in Frameworks */,
+				29A089370BCC1005CD2CBC6B /* Storage in Frameworks */,
+				26A8888974478B7E0FEDEAD6 /* StorageFactory in Frameworks */,
+				70388FCF78026FA0FA890A85 /* Models in Frameworks */,
+				F3836A3F9EDC42CF01FBE9C3 /* NetworkingGet in Frameworks */,
+				DF8EA4383CEE323ED5168B4C /* NetworkingLogging in Frameworks */,
+				E46B3718A8D3FB23FC1B4B6C /* ResilientDecoding in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE58A9B3FF00C04EE8267ACC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6CB8FDE4B1415A3F8773DDE /* DetailsFeature in Frameworks */,
+				95D155EF2D5621353ECBB72D /* HotelsRepository in Frameworks */,
+				61CB76C4457126DD5B6E485F /* DesignSystem in Frameworks */,
+				A275DB94283CF8C742900B2C /* Models in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C627E9CAAF114CA66B28EB82 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EE0DCD811EC6A5B5BEBAF42 /* SearchFeature in Frameworks */,
+				A63AA21FF9AC12D80F76F74D /* SearchRepository in Frameworks */,
+				B05C6A79C0C9B8D3CBE9A5E2 /* DesignSystem in Frameworks */,
+				8EF6DC20C9D2645903E8C818 /* Models in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FEA7000000000000000000F1 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				5CF6E530E7568E3F5BDA47CB /* App */,
+				72D5149FD04E27DDB131ABD5 /* Details */,
+				EB47EE149FCC28E79470E32F /* Search */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		12B1F82F006758E26960C7B8 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				564DF0DCC37324BE18C4CC6D /* Clients */,
+				EC6BF6CB3B84CF718421599C /* DesignSystem */,
+				FF1B1BD352FA64FF5D0BD249 /* Models */,
+				0D9437C5C77BDC0DCB643FFC /* Networking */,
+				7721970582036613F4E0260D /* Repositories */,
+				1E48373A4F9CBAC6601EAC5F /* ResilientDecoding */,
+				246B84038C45FFACC3849EFF /* Storage */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		2395C2AAFA5964E8ABA017ED /* SearchPreview */ = {
+			isa = PBXGroup;
+			children = (
+				557A491E2540932C53F0200A /* SearchPreviewApp.swift */,
+			);
+			path = SearchPreview;
+			sourceTree = "<group>";
+		};
+		7B3B9AF02D15125CD6DE99E8 /* DetailsPreview */ = {
+			isa = PBXGroup;
+			children = (
+				E4A510DB0008394CE6275907 /* DetailsPreviewApp.swift */,
+			);
+			path = DetailsPreview;
+			sourceTree = "<group>";
+		};
+		834BB0A0620AABD57110B38D = {
+			isa = PBXGroup;
+			children = (
+				9314304127FD1DBE68A7D1D7 /* CLAUDE.md */,
+				A70D38247EA6AE5FB2FCAD4B /* generate.sh */,
+				233E283969F63AA1443942EF /* project.yml */,
+				F619340D894E8763757D1FE5 /* README.md */,
+				936E18CF32F6D9991B705F87 /* REQUIREMENTS.md */,
+				FEA7000000000000000000F1 /* Features */,
+				12B1F82F006758E26960C7B8 /* Packages */,
+				992434FA97033BCCE1AA3C4E /* PreviewApps */,
+				D2027E80BA4A809F61A553F0 /* ResortPassApp */,
+				C30CD59E69BB5CDCF21A4E0D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		992434FA97033BCCE1AA3C4E /* PreviewApps */ = {
+			isa = PBXGroup;
+			children = (
+				7B3B9AF02D15125CD6DE99E8 /* DetailsPreview */,
+				2395C2AAFA5964E8ABA017ED /* SearchPreview */,
+			);
+			path = PreviewApps;
+			sourceTree = "<group>";
+		};
+		C30CD59E69BB5CDCF21A4E0D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9E51A4934FE575902A5E8D00 /* DetailsPreview.app */,
+				01EDCC900DE560379C437079 /* ResortPass.app */,
+				4144C6D5FE28F2B469D705AA /* SearchPreview.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D2027E80BA4A809F61A553F0 /* ResortPassApp */ = {
+			isa = PBXGroup;
+			children = (
+				78BD227728A6FCE9AAC2CF50 /* ResortPassApp.swift */,
+			);
+			path = ResortPassApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45B020411BE28EC9B0EB35BC /* SearchPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 981A529950E1D1F60522F1E1 /* Build configuration list for PBXNativeTarget "SearchPreview" */;
+			buildPhases = (
+				0BCE23B3766A6530E19070C8 /* Sources */,
+				C627E9CAAF114CA66B28EB82 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SearchPreview;
+			packageProductDependencies = (
+				C85AFCA025371E2CCA161A68 /* SearchFeature */,
+				322B04C40ED7F0AF2C2430F5 /* SearchRepository */,
+				C22A5A5052C78FA197890959 /* DesignSystem */,
+				5248CD4963F3A602AD586788 /* Models */,
+			);
+			productName = SearchPreview;
+			productReference = 4144C6D5FE28F2B469D705AA /* SearchPreview.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AC7951BAFB72CAC2FE3974CB /* DetailsPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E0D4D92F03F99E63B38CF43 /* Build configuration list for PBXNativeTarget "DetailsPreview" */;
+			buildPhases = (
+				ED30DA4B8DB3286F14238BCD /* Sources */,
+				AE58A9B3FF00C04EE8267ACC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DetailsPreview;
+			packageProductDependencies = (
+				FD5D3B2075961B9F769F218B /* DetailsFeature */,
+				109796F4920727C82FF7EB5F /* HotelsRepository */,
+				CC17EF08407E29981BDF4110 /* DesignSystem */,
+				9D774E24C6756E31618AB15C /* Models */,
+			);
+			productName = DetailsPreview;
+			productReference = 9E51A4934FE575902A5E8D00 /* DetailsPreview.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CEC3B9D93A43C6646E0D3213 /* ResortPass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0487C036CF3FFE872DEF8B94 /* Build configuration list for PBXNativeTarget "ResortPass" */;
+			buildPhases = (
+				36D0C9C1DE521A6DC325DC0D /* Sources */,
+				5B12DA9FBBDA87F301AE2D29 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ResortPass;
+			packageProductDependencies = (
+				88F7165F8DA603849DF85180 /* AppFeature */,
+				ED11E3B40AEDB9EFECCA476C /* SearchFeature */,
+				84E5ED6DE514A6191A6816CB /* DetailsFeature */,
+				0EF85B56437C3392BAE6FD95 /* SearchRepository */,
+				33CDE3CBA2F18D7CC21D0C8E /* SearchRepositoryLive */,
+				BB7DF27CAD037F7A03312DC6 /* HotelsRepository */,
+				AFE6BB93840BF609D3160716 /* HotelsRepositoryLive */,
+				935DCE1D20498059CCE52B99 /* DesignSystem */,
+				0001A0FD1E4DD0B587232225 /* DesignSystemNuke */,
+				37CCDE207F05EADA0EDCB3D3 /* SearchClient */,
+				B5B7D0CA830C9A88859C9C0F /* HotelsClient */,
+				3D851D4D6C97BF7B6741310E /* Storage */,
+				CC67287F0669C4D8D8799083 /* StorageFactory */,
+				78993359278E9B44215D863C /* Models */,
+				75AE78C9D237A82545B0F818 /* NetworkingGet */,
+				5DF3EB25D683D4D3CAADB7EE /* NetworkingLogging */,
+				8B727B357D849B8DFBFA94B6 /* ResilientDecoding */,
+			);
+			productName = ResortPass;
+			productReference = 01EDCC900DE560379C437079 /* ResortPass.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		093B4FCFD6FA6F94E00626C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 9B73133F4E508ACC8EC8B8BC /* Build configuration list for PBXProject "ResortPass" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 834BB0A0620AABD57110B38D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DF7A1DC3EFF7E74BBB12EC20 /* XCLocalSwiftPackageReference "Features/App" */,
+				31A10E80E03D2540C8F677E3 /* XCLocalSwiftPackageReference "Packages/Services/Clients" */,
+				0145158A28B0C4922759C33E /* XCLocalSwiftPackageReference "Packages/DesignSystem" */,
+				5C7ABFCD8A0B4512A749591A /* XCLocalSwiftPackageReference "Features/Details" */,
+				C8C3B46ACD1AE4098D5D5768 /* XCLocalSwiftPackageReference "Packages/Domain/Models" */,
+				7ECE117783829843C9B49B5F /* XCLocalSwiftPackageReference "Packages/Core/Networking" */,
+				30DB86EECA28E8D97E2F8502 /* XCLocalSwiftPackageReference "Packages/Domain/Repositories" */,
+				D9700A10E809E6FE86A266E9 /* XCLocalSwiftPackageReference "Packages/Core/ResilientDecoding" */,
+				9D3FF35D3E86BE1A6031C4B0 /* XCLocalSwiftPackageReference "Features/Search" */,
+				A4C9ABC72EA5912E2768EEE5 /* XCLocalSwiftPackageReference "Packages/Core/Storage" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC7951BAFB72CAC2FE3974CB /* DetailsPreview */,
+				CEC3B9D93A43C6646E0D3213 /* ResortPass */,
+				45B020411BE28EC9B0EB35BC /* SearchPreview */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0BCE23B3766A6530E19070C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03CD56056DF7718CCB0A27C1 /* SearchPreviewApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36D0C9C1DE521A6DC325DC0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBD8E7C3E307FCD9C39DD84E /* ResortPassApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED30DA4B8DB3286F14238BCD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEF45FD7F786C303AAE53B85 /* DetailsPreviewApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7C353CBBE775B4A1F961CF70 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9444AE4DDCBAFB4BAEDB0483 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.interview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		98FC6B55A5CD1AC5BE9C3BEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.interview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9C3C1C857205A4AFCB41AD72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.SearchPreview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A4DB552F7C5DE36B5881C46F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.DetailsPreview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D287C92312D23874B46F9F81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EADC6BD6A0ACCAE1FBF96D83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.SearchPreview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EC62420A42245892803E525F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-weak_framework SwiftData";
+				PRODUCT_BUNDLE_IDENTIFIER = com.resortpass.DetailsPreview;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0487C036CF3FFE872DEF8B94 /* Build configuration list for PBXNativeTarget "ResortPass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98FC6B55A5CD1AC5BE9C3BEF /* Debug */,
+				9444AE4DDCBAFB4BAEDB0483 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		981A529950E1D1F60522F1E1 /* Build configuration list for PBXNativeTarget "SearchPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EADC6BD6A0ACCAE1FBF96D83 /* Debug */,
+				9C3C1C857205A4AFCB41AD72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9B73133F4E508ACC8EC8B8BC /* Build configuration list for PBXProject "ResortPass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D287C92312D23874B46F9F81 /* Debug */,
+				7C353CBBE775B4A1F961CF70 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E0D4D92F03F99E63B38CF43 /* Build configuration list for PBXNativeTarget "DetailsPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC62420A42245892803E525F /* Debug */,
+				A4DB552F7C5DE36B5881C46F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0145158A28B0C4922759C33E /* XCLocalSwiftPackageReference "Packages/DesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DesignSystem;
+		};
+		30DB86EECA28E8D97E2F8502 /* XCLocalSwiftPackageReference "Packages/Domain/Repositories" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Domain/Repositories;
+		};
+		31A10E80E03D2540C8F677E3 /* XCLocalSwiftPackageReference "Packages/Services/Clients" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Services/Clients;
+		};
+		5C7ABFCD8A0B4512A749591A /* XCLocalSwiftPackageReference "Features/Details" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Features/Details;
+		};
+		7ECE117783829843C9B49B5F /* XCLocalSwiftPackageReference "Packages/Core/Networking" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/Networking;
+		};
+		9D3FF35D3E86BE1A6031C4B0 /* XCLocalSwiftPackageReference "Features/Search" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Features/Search;
+		};
+		A4C9ABC72EA5912E2768EEE5 /* XCLocalSwiftPackageReference "Packages/Core/Storage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/Storage;
+		};
+		C8C3B46ACD1AE4098D5D5768 /* XCLocalSwiftPackageReference "Packages/Domain/Models" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Domain/Models;
+		};
+		D9700A10E809E6FE86A266E9 /* XCLocalSwiftPackageReference "Packages/Core/ResilientDecoding" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/ResilientDecoding;
+		};
+		DF7A1DC3EFF7E74BBB12EC20 /* XCLocalSwiftPackageReference "Features/App" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Features/App;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0001A0FD1E4DD0B587232225 /* DesignSystemNuke */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystemNuke;
+		};
+		0EF85B56437C3392BAE6FD95 /* SearchRepository */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchRepository;
+		};
+		109796F4920727C82FF7EB5F /* HotelsRepository */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HotelsRepository;
+		};
+		322B04C40ED7F0AF2C2430F5 /* SearchRepository */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchRepository;
+		};
+		33CDE3CBA2F18D7CC21D0C8E /* SearchRepositoryLive */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchRepositoryLive;
+		};
+		37CCDE207F05EADA0EDCB3D3 /* SearchClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchClient;
+		};
+		3D851D4D6C97BF7B6741310E /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Storage;
+		};
+		5248CD4963F3A602AD586788 /* Models */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Models;
+		};
+		5DF3EB25D683D4D3CAADB7EE /* NetworkingLogging */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkingLogging;
+		};
+		75AE78C9D237A82545B0F818 /* NetworkingGet */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkingGet;
+		};
+		78993359278E9B44215D863C /* Models */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Models;
+		};
+		84E5ED6DE514A6191A6816CB /* DetailsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DetailsFeature;
+		};
+		88F7165F8DA603849DF85180 /* AppFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppFeature;
+		};
+		8B727B357D849B8DFBFA94B6 /* ResilientDecoding */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ResilientDecoding;
+		};
+		935DCE1D20498059CCE52B99 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		9D774E24C6756E31618AB15C /* Models */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Models;
+		};
+		AFE6BB93840BF609D3160716 /* HotelsRepositoryLive */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HotelsRepositoryLive;
+		};
+		B5B7D0CA830C9A88859C9C0F /* HotelsClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HotelsClient;
+		};
+		BB7DF27CAD037F7A03312DC6 /* HotelsRepository */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HotelsRepository;
+		};
+		C22A5A5052C78FA197890959 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		C85AFCA025371E2CCA161A68 /* SearchFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchFeature;
+		};
+		CC17EF08407E29981BDF4110 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		CC67287F0669C4D8D8799083 /* StorageFactory */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StorageFactory;
+		};
+		ED11E3B40AEDB9EFECCA476C /* SearchFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SearchFeature;
+		};
+		FD5D3B2075961B9F769F218B /* DetailsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DetailsFeature;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 093B4FCFD6FA6F94E00626C4 /* Project object */;
+}

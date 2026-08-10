@@ -1,0 +1,142 @@
+name: ResortPass
+options:
+  bundleIdPrefix: com.resortpass
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+# Local packages, referenced by path so they stay editable in the project navigator. The reusable
+# layers live under Packages/; the app's own features live under Features/.
+packages:
+  Networking: { path: Packages/Core/Networking }
+  ResilientDecoding: { path: Packages/Core/ResilientDecoding }
+  Storage: { path: Packages/Core/Storage }
+  Models: { path: Packages/Domain/Models }
+  Clients: { path: Packages/Services/Clients }
+  Repositories: { path: Packages/Domain/Repositories }
+  DesignSystem: { path: Packages/DesignSystem }
+
+  # Application features, and the composition root that wires them together.
+  App: { path: Features/App }
+  Search: { path: Features/Search }
+  Details: { path: Features/Details }
+
+# Shared by the per-feature preview apps below.
+previewAppSettings: &preview_app_settings
+  GENERATE_INFOPLIST_FILE: YES
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+  TARGETED_DEVICE_FAMILY: "1"
+  SWIFT_VERSION: "5.9"
+  OTHER_LDFLAGS: "-weak_framework SwiftData"
+  INFOPLIST_KEY_UILaunchScreen_Generation: YES
+  INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+
+# Visible in the navigator, deliberately in no target: `buildPhase: none` keeps them out of the app
+# bundle, so editing them never triggers a rebuild and they are never copied into the product.
+fileGroups:
+  - README.md
+  - REQUIREMENTS.md
+  - CLAUDE.md
+  - project.yml
+  - generate.sh
+
+targets:
+  ResortPass:
+    type: application
+    platform: iOS
+    sources:
+      - ResortPassApp
+    dependencies:
+      - package: App
+        product: AppFeature
+      - package: Search
+        product: SearchFeature
+      - package: Details
+        product: DetailsFeature
+      - package: Repositories
+        product: SearchRepository
+      - package: Repositories
+        product: SearchRepositoryLive
+      - package: Repositories
+        product: HotelsRepository
+      - package: Repositories
+        product: HotelsRepositoryLive
+      - package: DesignSystem
+        product: DesignSystem
+      - package: DesignSystem
+        product: DesignSystemNuke
+      - package: Clients
+        product: SearchClient
+      - package: Clients
+        product: HotelsClient
+      - package: Storage
+        product: Storage
+      - package: Storage
+        product: StorageFactory
+      - package: Models
+        product: Models
+      - package: Networking
+        product: NetworkingGet
+      - package: Networking
+        product: NetworkingLogging
+      - package: ResilientDecoding
+        product: ResilientDecoding
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.resortpass.interview
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"          # iPhone only
+        SWIFT_VERSION: "5.9"
+        # SwiftData is iOS 17+; weak-link it so the app still launches on iOS 16
+        # (the SwiftDataStore is @available-gated and never touched there).
+        OTHER_LDFLAGS: "-weak_framework SwiftData"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    scheme:
+      testTargets: []
+
+  # One tiny app per feature, so a screen can be run on a simulator without the app around it —
+  # touch, scrolling, the keyboard, VoiceOver and the debugger, none of which a preview canvas
+  # gives you. Each links exactly one feature: building DetailsPreview never compiles SearchFeature.
+  DetailsPreview:
+    type: application
+    platform: iOS
+    sources:
+      - PreviewApps/DetailsPreview
+    dependencies:
+      - package: Details
+        product: DetailsFeature
+      - package: Repositories
+        product: HotelsRepository
+      - package: DesignSystem
+        product: DesignSystem
+      - package: Models
+        product: Models
+    settings:
+      base: *preview_app_settings
+      PRODUCT_BUNDLE_IDENTIFIER: com.resortpass.interview.details-preview
+    scheme:
+      testTargets: []
+
+  SearchPreview:
+    type: application
+    platform: iOS
+    sources:
+      - PreviewApps/SearchPreview
+    dependencies:
+      - package: Search
+        product: SearchFeature
+      - package: Repositories
+        product: SearchRepository
+      - package: DesignSystem
+        product: DesignSystem
+      - package: Models
+        product: Models
+    settings:
+      base: *preview_app_settings
+      PRODUCT_BUNDLE_IDENTIFIER: com.resortpass.interview.search-preview
+    scheme:
+      testTargets: []

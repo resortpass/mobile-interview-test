@@ -1,0 +1,3 @@
+/* Shared UI strings. Scoped to this package's bundle (Bundle.module). */
+"rating.accessibility %@" = "Rated %@ out of 5";
+"empty.retry" = "Try Again";
