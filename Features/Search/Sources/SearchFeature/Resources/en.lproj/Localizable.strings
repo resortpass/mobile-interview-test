@@ -1,0 +1,19 @@
+/* Search screen. Scoped to this package's bundle (Bundle.module). */
+"search.title" = "Search";
+"search.prompt" = "Search for a place";
+
+"search.recents.header" = "Recent";
+"search.row.hint" = "Shows day passes near this place";
+"search.loading" = "Searching";
+
+"search.idle.title" = "Find day passes";
+"search.idle.description" = "Search for a city or hotel to see day passes nearby.";
+
+"search.empty.title" = "No places found";
+"search.empty.description" = "Check the spelling, or try a nearby city.";
+
+"search.failed.title" = "Something went wrong";
+"search.failed.offline" = "You appear to be offline. Check your connection and try again.";
+"search.failed.timedOut" = "The search took too long to respond. Try again.";
+"search.failed.server" = "We couldn't reach the search service. Try again in a moment.";
+"search.failed.unknown" = "The search couldn't be completed. Try again.";

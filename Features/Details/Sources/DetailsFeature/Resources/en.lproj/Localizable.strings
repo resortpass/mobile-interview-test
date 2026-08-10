@@ -1,0 +1,19 @@
+/* Hotel listing screen. Scoped to this package's bundle (Bundle.module). */
+"hotels.title" = "Search Results";
+
+"favorite.add" = "Add to favourites";
+"favorite.remove" = "Remove from favourites";
+"hotels.loading" = "Loading hotels";
+"hotels.loadingMore" = "Loading more hotels";
+
+"hotels.card.from %@" = "From %@";
+"hotels.card.reviews %@" = "(%@)";
+
+"hotels.empty.title" = "No hotels here";
+"hotels.empty.description" = "We couldn't find day passes for this location.";
+
+"hotels.failed.title" = "Something went wrong";
+"hotels.failed.offline" = "You appear to be offline. Check your connection and try again.";
+"hotels.failed.timedOut" = "The listing took too long to load. Try again.";
+"hotels.failed.server" = "We couldn't reach the listing service. Try again in a moment.";
+"hotels.failed.unknown" = "The listing couldn't be loaded. Try again.";

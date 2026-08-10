@@ -1,0 +1,19 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.build-xcode/
+
+# macOS
+.DS_Store
+
+# Only the app project pins dependencies; a library package resolving standalone does not.
+Packages/**/Package.resolved
+Features/**/Package.resolved
